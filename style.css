@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #1a1a2e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #eee;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+h1 {
+  font-size: 2rem;
+  color: #4ecca3;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.scoreboard {
+  display: flex;
+  gap: 32px;
+  font-size: 1rem;
+  color: #aaa;
+}
+
+.scoreboard span span {
+  color: #4ecca3;
+  font-weight: bold;
+}
+
+#gameCanvas {
+  border: 3px solid #4ecca3;
+  border-radius: 4px;
+  background: #0f0f23;
+  display: block;
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  padding: 10px 24px;
+  border: 2px solid #4ecca3;
+  background: transparent;
+  color: #4ecca3;
+  font-size: 0.95rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+button:hover:not(:disabled) {
+  background: #4ecca3;
+  color: #1a1a2e;
+}
+
+button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.instructions {
+  font-size: 0.85rem;
+  color: #666;
+}
